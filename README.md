@@ -8,11 +8,11 @@ make.fun bounty
 
 ## The entry
 
-> My Wi-Fi router reboots itself at 3 a.m. every night — the only gadget in this house with a healthier sleep schedule than mine.
+> My Wi-Fi router reboots itself at 3 a.m. every night, mid-doomscroll — the only gadget in this house with a healthier sleep schedule than me.
 
-One original line, 130 characters, inside the 200-character limit. It roasts
+One original line, 141 characters, inside the 200-character limit. It roasts
 a gadget used every day (the router), with a concrete, specific gripe — the
-nightly 3 a.m. reboot — and a twist: the router sleeps better than its owner.
+nightly 3 a.m. reboot, mid-doomscroll — and a twist: the router sleeps better than its owner.
 
 ## Run it
 

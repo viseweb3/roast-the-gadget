@@ -8,16 +8,17 @@
 //
 // This line roasts the Wi-Fi router — a gadget every household uses daily,
 // yet nobody ever thinks to roast. The concrete, specific gripe is the
-// nightly 3 a.m. reboot, a real behaviour of home routers; the twist turns
-// it into the one thing in the house with a healthier sleep schedule than
-// its owner. No gadget named in the bounty description's own examples
-// (dying phone, rating-begging app, firmware-update kettle) is reused, and
-// no entry already on the board roasts a router, so the angle is fresh.
+// nightly 3 a.m. reboot, a real behaviour of home routers, striking
+// mid-doomscroll; the twist turns it into the one thing in the house with
+// a healthier sleep schedule than its owner. No gadget named in the bounty
+// description's own examples (dying phone, rating-begging app,
+// firmware-update kettle) is reused, and no entry already on the board
+// roasts a router, so the angle is fresh.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ROAST =
-  "My Wi-Fi router reboots itself at 3 a.m. every night — the only gadget in this house with a healthier sleep schedule than mine.";
+  "My Wi-Fi router reboots itself at 3 a.m. every night, mid-doomscroll — the only gadget in this house with a healthier sleep schedule than me.";
 
 // The gate needs 1–200 characters of non-whitespace UTF-8 text on one line,
 // so refuse to write anything that does not meet it instead of silently
